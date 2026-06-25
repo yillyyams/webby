@@ -15,7 +15,7 @@
       elements: [
         { data: { id: 'a', label: 'Philosophy of Mind' } },
         { data: { id: 'b', label: 'Neuroscience' } },
-        { data: { id: 'source', 'target': 'b', id: 'edge1' } }
+        { data: { id: 'edge1', source: 'a', target: 'b' } }
       ],
       style: [
         {
@@ -29,6 +29,13 @@
             'text-halign': 'center',
             'width': 120,
             'height': 120
+          }
+        },
+        {
+          selector: 'edge',
+          style: {
+            'width': 2,
+            'line-color': '#888'
           }
         }
       ],
